@@ -1,4 +1,15 @@
-balance = 1000
+balance = input('enter your balance :')
+
+try :
+    balance = int(balance)
+except ValueError:
+    print('please enter a valid number')
+    exit()
+    
+if balance < 0 :
+    print('your balance must be positive ')
+    exit()    
+    
 menu = {
         1 : "1:show balance" ,
         2 : "2:add money" ,
